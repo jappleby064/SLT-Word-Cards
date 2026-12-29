@@ -396,6 +396,30 @@
     if (!document.hidden && waiting && dayNumber(new Date()) !== openedOn) location.reload();
   });
   const openedOn = dayNumber(new Date());
+
+  // A new quiz comes out at the player's own midnight.
+  function showNextQuiz() {
+    const now = new Date();
+    const lines = document.querySelectorAll('.next-quiz');
+    if (dayNumber(now) !== openedOn) {
+      lines.forEach((p) => {
+        if (p.querySelector('a')) return;
+        const a = el('a', '', 'Open it');
+        a.href = location.href;
+        p.replaceChildren('The next quiz is out now. ', a);
+      });
+      return;
+    }
+    const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+    const minutes = Math.ceil((next - now) / 60000);
+    const count = (n, unit) => (n ? `${n} ${unit}${n === 1 ? '' : 's'}` : '');
+    const left = [count(Math.floor(minutes / 60), 'hour'), count(minutes % 60, 'minute')].filter(Boolean).join(' ');
+    const day = next.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+    const text = `${day}, 12am (in ${left})`;
+    lines.forEach((p) => { p.replaceChildren(el('b', '', 'Next quiz: '), text); });
+  }
+  showNextQuiz();
+  setInterval(showNextQuiz, 5000);
   $('play').onclick = () => start();
   $('untimed').onclick = () => start(true);
   $('again').onclick = () => start(); // the new attempt replaces the saved one

@@ -23,6 +23,7 @@
   // Symbols that only appear as options in choice questions.
   const OTHERS = [
     ['ħ', 'h with stroke'], ['ø', 'slashed o'], ['œ', 'o e ligature'], ['ɶ', 'small capital o e ligature'],
+    ['ɜ', 'reversed epsilon'], ['ɐ', 'turned a'], ['ɨ', 'barred i'], ['ɘ', 'reversed e'], ['ʂ', 's with right tail'], ['ʐ', 'z with right tail'],
     ['ɲ', 'n with left hook'],
     ['ɱ', 'm with hook'],
     ['ɳ', 'n with right tail'],

@@ -5762,5 +5762,1668 @@ window.QUESTIONS = [
    }
   ],
   "rejects": []
+ },
+ {
+  "id": "q57",
+  "input": "text",
+  "prompt": "Name a profession regulated by the HCPC",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Occupational therapist",
+    "level": 0,
+    "aliases": [
+     "OT"
+    ]
+   },
+   {
+    "answer": "Physiotherapist",
+    "level": 0,
+    "aliases": [
+     "physio",
+     "physiotherapy",
+     "physiotherapists",
+     "physical"
+    ]
+   },
+   {
+    "answer": "Paramedic",
+    "level": 1,
+    "aliases": [
+     "paramedics"
+    ]
+   },
+   {
+    "answer": "Dietitian",
+    "level": 1,
+    "aliases": [
+     "dietitians",
+     "dietician",
+     "dieticians"
+    ]
+   },
+   {
+    "answer": "Radiographer",
+    "level": 2,
+    "aliases": [
+     "radiographers",
+     "radiography"
+    ]
+   },
+   {
+    "answer": "Practitioner psychologist",
+    "level": 2,
+    "aliases": [
+     "psychologist",
+     "psychologists",
+     "practitioner psychologists",
+     "clinical psychologist"
+    ]
+   },
+   {
+    "answer": "Arts therapist",
+    "level": 3,
+    "aliases": [
+     "art",
+     "music",
+     "drama",
+     "dramatherapist",
+     "art psychotherapist"
+    ]
+   },
+   {
+    "answer": "Podiatrist",
+    "level": 3,
+    "aliases": [
+     "podiatrists",
+     "chiropodist",
+     "chiropodists"
+    ]
+   },
+   {
+    "answer": "Operating department practitioner",
+    "level": 4,
+    "aliases": [
+     "ODP",
+     "operating department practitioners"
+    ]
+   },
+   {
+    "answer": "Biomedical scientist",
+    "level": 4,
+    "aliases": [
+     "biomedical scientists"
+    ]
+   },
+   {
+    "answer": "Orthoptist",
+    "level": 5,
+    "aliases": [
+     "orthoptists"
+    ]
+   },
+   {
+    "answer": "Prosthetist or orthotist",
+    "level": 5,
+    "aliases": [
+     "prosthetist",
+     "orthotist",
+     "prosthetists",
+     "orthotists"
+    ]
+   },
+   {
+    "answer": "Hearing aid dispenser",
+    "level": 6,
+    "aliases": [
+     "hearing aid dispensers"
+    ]
+   },
+   {
+    "answer": "Clinical scientist",
+    "level": 7,
+    "aliases": [
+     "clinical scientists"
+    ],
+    "note": "Clinical scientists carry out and advise on specialist tests."
+   }
+  ],
+  "rejects": [
+   "Nurse",
+   "nurses",
+   "doctor",
+   "audiologist"
+  ],
+  "source": "https://www.hcpc-uk.org/about-us/who-we-regulate/the-professions/"
+ },
+ {
+  "id": "q58",
+  "input": "text",
+  "prompt": "Name a sign system, or a sign or touch-based way of communicating, used in the UK",
+  "ignore": [
+   "language",
+   "system",
+   "signing"
+  ],
+  "answers": [
+   {
+    "answer": "British Sign Language",
+    "level": 0,
+    "aliases": [
+     "BSL",
+     "sign"
+    ]
+   },
+   {
+    "answer": "Makaton",
+    "level": 0
+   },
+   {
+    "answer": "Sign Supported English",
+    "level": 1,
+    "aliases": [
+     "SSE"
+    ]
+   },
+   {
+    "answer": "Signalong",
+    "level": 2
+   },
+   {
+    "answer": "Braille",
+    "level": 1
+   },
+   {
+    "answer": "Fingerspelling",
+    "level": 2,
+    "aliases": [
+     "finger spelling"
+    ]
+   },
+   {
+    "answer": "Deafblind manual",
+    "level": 4,
+    "aliases": [
+     "deafblind manual alphabet"
+    ]
+   },
+   {
+    "answer": "Objects of reference",
+    "level": 3
+   },
+   {
+    "answer": "Paget Gorman",
+    "level": 4,
+    "aliases": [
+     "paget gorman signed speech"
+    ]
+   },
+   {
+    "answer": "Irish Sign Language",
+    "level": 4,
+    "aliases": [
+     "ISL"
+    ]
+   },
+   {
+    "answer": "Cued speech",
+    "level": 5,
+    "aliases": [
+     "cued articulation"
+    ]
+   },
+   {
+    "answer": "Hand-under-hand",
+    "level": 5,
+    "aliases": [
+     "hands on",
+     "tactile",
+     "tactile BSL"
+    ]
+   },
+   {
+    "answer": "Visual frame",
+    "level": 6
+   },
+   {
+    "answer": "Block alphabet",
+    "level": 6,
+    "aliases": [
+     "block"
+    ]
+   },
+   {
+    "answer": "Moon",
+    "level": 7,
+    "aliases": [
+     "moon alphabet"
+    ],
+    "note": "Raised lines, curves and dots that are read by touch."
+   },
+   {
+    "answer": "Tadoma",
+    "level": 7,
+    "note": "Lipreading by touch."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.sense.org.uk/information-and-advice/communication/"
+ },
+ {
+  "id": "q59",
+  "input": "text",
+  "prompt": "Name a cause of aphasia given on the NHS website",
+  "ignore": [
+   "a",
+   "the",
+   "brain"
+  ],
+  "answers": [
+   {
+    "answer": "Stroke",
+    "level": 0,
+    "aliases": [
+     "CVA"
+    ]
+   },
+   {
+    "answer": "Head injury",
+    "level": 0,
+    "aliases": [
+     "severe head injury",
+     "TBI",
+     "traumatic injury",
+     "injury"
+    ]
+   },
+   {
+    "answer": "Tumour",
+    "level": 1,
+    "aliases": [
+     "tumor",
+     "cancer"
+    ]
+   },
+   {
+    "answer": "Dementia",
+    "level": 2,
+    "aliases": [
+     "progressive condition",
+     "alzheimers"
+    ]
+   },
+   {
+    "answer": "Bleeding in the brain",
+    "level": 3,
+    "aliases": [
+     "bleeding",
+     "bleed",
+     "haemorrhage",
+     "hemorrhage"
+    ]
+   },
+   {
+    "answer": "Infection in the brain",
+    "level": 4,
+    "aliases": [
+     "infection",
+     "encephalitis",
+     "meningitis"
+    ]
+   },
+   {
+    "answer": "Alcohol-related damage",
+    "level": 7,
+    "aliases": [
+     "alcohol",
+     "alcohol related"
+    ]
+   },
+   {
+    "answer": "Drug-related damage",
+    "level": 7,
+    "aliases": [
+     "drugs",
+     "drug",
+     "drug related"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/conditions/aphasia/"
+ },
+ {
+  "id": "q60",
+  "input": "text",
+  "prompt": "Name a cause of dysarthria given on the NHS website",
+  "ignore": [
+   "disease"
+  ],
+  "answers": [
+   {
+    "answer": "Stroke",
+    "level": 0,
+    "aliases": [
+     "CVA"
+    ]
+   },
+   {
+    "answer": "Parkinson's",
+    "level": 0,
+    "aliases": [
+     "parkinson"
+    ]
+   },
+   {
+    "answer": "Motor neurone disease",
+    "level": 1,
+    "aliases": [
+     "MND",
+     "motor neuron",
+     "ALS"
+    ]
+   },
+   {
+    "answer": "Head injury",
+    "level": 1,
+    "aliases": [
+     "severe head injury",
+     "TBI",
+     "brain injury"
+    ]
+   },
+   {
+    "answer": "Cerebral palsy",
+    "level": 1,
+    "aliases": [
+     "CP"
+    ]
+   },
+   {
+    "answer": "Multiple sclerosis",
+    "level": 2,
+    "aliases": [
+     "MS"
+    ]
+   },
+   {
+    "answer": "Brain tumour",
+    "level": 3,
+    "aliases": [
+     "tumour",
+     "brain tumor",
+     "tumor",
+     "brain tumours"
+    ]
+   },
+   {
+    "answer": "Down's syndrome",
+    "level": 5,
+    "aliases": [
+     "downs",
+     "down syndrome"
+    ]
+   },
+   {
+    "answer": "Medicines",
+    "level": 6,
+    "aliases": [
+     "medication",
+     "side effect of medicines",
+     "epilepsy medicines",
+     "drugs",
+     "medicine"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/conditions/dysarthria/"
+ },
+ {
+  "id": "q61",
+  "input": "text",
+  "prompt": "Name a sign or effect of dysphagia given on the NHS website",
+  "ignore": [
+   "a",
+   "the"
+  ],
+  "answers": [
+   {
+    "answer": "Coughing",
+    "level": 0,
+    "aliases": [
+     "cough",
+     "coughing when eating",
+     "coughing when drinking"
+    ]
+   },
+   {
+    "answer": "Choking",
+    "level": 0,
+    "aliases": [
+     "choke"
+    ]
+   },
+   {
+    "answer": "Wet or gurgly voice",
+    "level": 0,
+    "aliases": [
+     "wet voice",
+     "gurgly voice",
+     "gurgly",
+     "wet sounding voice",
+     "wet"
+    ]
+   },
+   {
+    "answer": "Weight loss",
+    "level": 1,
+    "aliases": [
+     "losing weight"
+    ]
+   },
+   {
+    "answer": "Chest infections",
+    "level": 1,
+    "aliases": [
+     "chest infection",
+     "repeated chest infections",
+     "recurrent chest infections",
+     "pneumonia",
+     "aspiration pneumonia"
+    ]
+   },
+   {
+    "answer": "Food getting stuck",
+    "level": 2,
+    "aliases": [
+     "food sticking",
+     "sticking",
+     "food stuck in throat",
+     "food stuck"
+    ]
+   },
+   {
+    "answer": "Drooling",
+    "level": 3,
+    "aliases": [
+     "drool",
+     "dribbling"
+    ]
+   },
+   {
+    "answer": "Dehydration",
+    "level": 3,
+    "aliases": [
+     "dehydrated"
+    ]
+   },
+   {
+    "answer": "Problems chewing",
+    "level": 5,
+    "aliases": [
+     "difficulty chewing",
+     "chewing",
+     "trouble chewing"
+    ]
+   },
+   {
+    "answer": "Bringing food back up",
+    "level": 5,
+    "aliases": [
+     "regurgitation",
+     "bringing food up"
+    ]
+   },
+   {
+    "answer": "Food coming through the nose",
+    "level": 7,
+    "aliases": [
+     "nasal regurgitation",
+     "food down nose",
+     "food through nose",
+     "nasal"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/"
+ },
+ {
+  "id": "q62",
+  "input": "text",
+  "prompt": "Name a condition or group more likely to have dysphagia, according to the NHS website",
+  "ignore": [
+   "disease"
+  ],
+  "answers": [
+   {
+    "answer": "Stroke",
+    "level": 0,
+    "aliases": [
+     "CVA"
+    ]
+   },
+   {
+    "answer": "Dementia",
+    "level": 0,
+    "aliases": [
+     "alzheimers"
+    ]
+   },
+   {
+    "answer": "Learning disability",
+    "level": 1,
+    "aliases": [
+     "learning disabilities",
+     "LD"
+    ]
+   },
+   {
+    "answer": "Multiple sclerosis",
+    "level": 1,
+    "aliases": [
+     "MS"
+    ]
+   },
+   {
+    "answer": "Cerebral palsy",
+    "level": 1,
+    "aliases": [
+     "CP"
+    ]
+   },
+   {
+    "answer": "COPD",
+    "level": 2,
+    "aliases": [
+     "chronic obstructive pulmonary",
+     "breathing problems"
+    ]
+   },
+   {
+    "answer": "Cancer",
+    "level": 1,
+    "aliases": [
+     "mouth cancer",
+     "oesophageal cancer",
+     "esophageal cancer",
+     "head and neck cancer",
+     "throat cancer"
+    ]
+   },
+   {
+    "answer": "Reflux",
+    "level": 3,
+    "aliases": [
+     "acid reflux",
+     "heartburn",
+     "GORD",
+     "GORD reflux",
+     "gastro oesophageal reflux"
+    ]
+   },
+   {
+    "answer": "Cleft lip and palate",
+    "level": 4,
+    "aliases": [
+     "cleft palate",
+     "cleft",
+     "cleft lip"
+    ]
+   },
+   {
+    "answer": "Medicines",
+    "level": 5,
+    "aliases": [
+     "antipsychotics",
+     "medication",
+     "people taking antipsychotics",
+     "antipsychotic medication"
+    ]
+   },
+   {
+    "answer": "Achalasia",
+    "level": 7,
+    "note": "A rare condition in which the oesophagus does not move food down properly."
+   },
+   {
+    "answer": "Eosinophilic oesophagitis",
+    "level": 7,
+    "aliases": [
+     "EoE",
+     "eosinophilic esophagitis"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/symptoms/swallowing-problems-dysphagia/"
+ },
+ {
+  "id": "q63",
+  "input": "text",
+  "prompt": "Name a type of cerebral palsy, or a term for which limbs it affects",
+  "ignore": [
+   "cerebral",
+   "palsy",
+   "CP"
+  ],
+  "answers": [
+   {
+    "answer": "Spastic",
+    "level": 0,
+    "aliases": [
+     "spasticity"
+    ]
+   },
+   {
+    "answer": "Ataxic",
+    "level": 1,
+    "aliases": [
+     "ataxia"
+    ]
+   },
+   {
+    "answer": "Hemiplegia",
+    "level": 1,
+    "aliases": [
+     "hemiplegic"
+    ]
+   },
+   {
+    "answer": "Dyskinetic",
+    "level": 2,
+    "aliases": [
+     "dyskinesia"
+    ]
+   },
+   {
+    "answer": "Mixed",
+    "level": 2
+   },
+   {
+    "answer": "Diplegia",
+    "level": 2,
+    "aliases": [
+     "diplegic"
+    ]
+   },
+   {
+    "answer": "Quadriplegia",
+    "level": 2,
+    "aliases": [
+     "quadriplegic",
+     "tetraplegia"
+    ]
+   },
+   {
+    "answer": "Athetoid",
+    "level": 4,
+    "aliases": [
+     "athetosis"
+    ]
+   },
+   {
+    "answer": "Dystonic",
+    "level": 5,
+    "aliases": [
+     "dystonia"
+    ]
+   },
+   {
+    "answer": "Monoplegia",
+    "level": 6,
+    "aliases": [
+     "monoplegic"
+    ]
+   },
+   {
+    "answer": "Choreoathetoid",
+    "level": 7
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/conditions/cerebral-palsy/symptoms/"
+ },
+ {
+  "id": "q67",
+  "input": "text",
+  "prompt": "Name an IDDSI testing method",
+  "ignore": [
+   "test",
+   "IDDSI",
+   "testing"
+  ],
+  "answers": [
+   {
+    "answer": "Flow",
+    "level": 0,
+    "aliases": [
+     "syringe",
+     "syringe flow",
+     "gravity flow"
+    ]
+   },
+   {
+    "answer": "Fork pressure",
+    "level": 1,
+    "aliases": [
+     "fork"
+    ]
+   },
+   {
+    "answer": "Fork drip",
+    "level": 1,
+    "aliases": [
+     "drip"
+    ]
+   },
+   {
+    "answer": "Spoon tilt",
+    "level": 1,
+    "aliases": [
+     "tilt"
+    ]
+   },
+   {
+    "answer": "Spoon pressure",
+    "level": 4,
+    "aliases": [
+     "spoon"
+    ]
+   },
+   {
+    "answer": "Finger",
+    "level": 5,
+    "aliases": [
+     "finger pressure"
+    ]
+   },
+   {
+    "answer": "Chopstick",
+    "level": 7,
+    "aliases": [
+     "chopsticks"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.iddsi.org/standards/testing-methods"
+ },
+ {
+  "id": "q68",
+  "input": "text",
+  "prompt": "Name one of the seven aspects of Phase One in Letters and Sounds",
+  "ignore": [
+   "sounds",
+   "sound",
+   "general",
+   "discrimination"
+  ],
+  "answers": [
+   {
+    "answer": "Rhythm and rhyme",
+    "level": 0,
+    "aliases": [
+     "rhyme",
+     "rhythm",
+     "rhyming"
+    ]
+   },
+   {
+    "answer": "Alliteration",
+    "level": 1
+   },
+   {
+    "answer": "Environmental sounds",
+    "level": 2,
+    "aliases": [
+     "environment"
+    ]
+   },
+   {
+    "answer": "Oral blending and segmenting",
+    "level": 1,
+    "aliases": [
+     "blending",
+     "segmenting",
+     "oral blending",
+     "oral segmenting",
+     "blending and segmenting"
+    ]
+   },
+   {
+    "answer": "Instrumental sounds",
+    "level": 5,
+    "aliases": [
+     "instruments"
+    ]
+   },
+   {
+    "answer": "Voice sounds",
+    "level": 6
+   },
+   {
+    "answer": "Body percussion",
+    "level": 7
+   }
+  ],
+  "rejects": [],
+  "source": "https://assets.publishing.service.gov.uk/media/5a7aa7b6e5274a34770e630c/Letters_and_Sounds_-_DFES-00281-2007.pdf"
+ },
+ {
+  "id": "q69",
+  "input": "text",
+  "prompt": "Name a symptom of Parkinson's disease given on the NHS website",
+  "ignore": [
+   "problems",
+   "difficulties",
+   "difficulty"
+  ],
+  "answers": [
+   {
+    "answer": "Tremor",
+    "level": 0,
+    "aliases": [
+     "shaking",
+     "tremors"
+    ]
+   },
+   {
+    "answer": "Slowness of movement",
+    "level": 1,
+    "aliases": [
+     "bradykinesia",
+     "slow movement",
+     "slowness"
+    ]
+   },
+   {
+    "answer": "Rigidity",
+    "level": 1,
+    "aliases": [
+     "stiffness",
+     "muscle stiffness",
+     "stiff muscles"
+    ]
+   },
+   {
+    "answer": "Dysphagia",
+    "level": 1,
+    "aliases": [
+     "swallowing"
+    ]
+   },
+   {
+    "answer": "Balance",
+    "level": 2,
+    "aliases": [
+     "falls",
+     "poor balance",
+     "balance problem"
+    ]
+   },
+   {
+    "answer": "Shuffling walk",
+    "level": 2,
+    "aliases": [
+     "shuffling",
+     "shuffling gait",
+     "slow walk"
+    ]
+   },
+   {
+    "answer": "Drooling",
+    "level": 3,
+    "aliases": [
+     "excess saliva",
+     "saliva",
+     "dribbling"
+    ]
+   },
+   {
+    "answer": "Dementia",
+    "level": 3
+   },
+   {
+    "answer": "Depression",
+    "level": 3
+   },
+   {
+    "answer": "Anxiety",
+    "level": 4
+   },
+   {
+    "answer": "Loss of smell",
+    "level": 4,
+    "aliases": [
+     "anosmia",
+     "loss of sense of smell"
+    ]
+   },
+   {
+    "answer": "Constipation",
+    "level": 5
+   },
+   {
+    "answer": "Insomnia",
+    "level": 5,
+    "aliases": [
+     "sleeping",
+     "poor sleep",
+     "sleep"
+    ]
+   },
+   {
+    "answer": "Hallucinations",
+    "level": 5,
+    "aliases": [
+     "visual hallucinations"
+    ]
+   },
+   {
+    "answer": "Mild cognitive impairment",
+    "level": 4,
+    "aliases": [
+     "memory",
+     "cognitive impairment"
+    ]
+   },
+   {
+    "answer": "Dizziness",
+    "level": 6,
+    "aliases": [
+     "fainting",
+     "low blood pressure",
+     "dizzy"
+    ]
+   },
+   {
+    "answer": "Excessive sweating",
+    "level": 7,
+    "aliases": [
+     "sweating",
+     "hyperhidrosis"
+    ]
+   },
+   {
+    "answer": "Nerve pain",
+    "level": 6,
+    "aliases": [
+     "pain"
+    ]
+   },
+   {
+    "answer": "Urinary incontinence",
+    "level": 6,
+    "aliases": [
+     "incontinence",
+     "peeing",
+     "urinary"
+    ]
+   },
+   {
+    "answer": "Delusions",
+    "level": 6
+   },
+   {
+    "answer": "Dystonia",
+    "level": 6,
+    "aliases": [
+     "cramps",
+     "muscle cramps"
+    ]
+   },
+   {
+    "answer": "Blurred vision",
+    "level": 7
+   },
+   {
+    "answer": "Erectile dysfunction",
+    "level": 7,
+    "aliases": [
+     "sexual dysfunction"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/conditions/parkinsons-disease/symptoms/"
+ },
+ {
+  "id": "q70",
+  "input": "text",
+  "prompt": "Name a hearing test used in the UK",
+  "ignore": [
+   "hearing",
+   "test",
+   "testing"
+  ],
+  "answers": [
+   {
+    "answer": "Pure tone audiometry",
+    "level": 0,
+    "aliases": [
+     "PTA",
+     "pure tone",
+     "audiometry",
+     "audiogram"
+    ]
+   },
+   {
+    "answer": "Tympanometry",
+    "level": 1,
+    "aliases": [
+     "tympanogram"
+    ]
+   },
+   {
+    "answer": "Otoacoustic emissions",
+    "level": 1,
+    "aliases": [
+     "OAE",
+     "automated otoacoustic emissions",
+     "AOAE",
+     "newborn screening",
+     "otoacoustic"
+    ]
+   },
+   {
+    "answer": "Visual reinforcement audiometry",
+    "level": 2,
+    "aliases": [
+     "VRA",
+     "visual reinforcement"
+    ]
+   },
+   {
+    "answer": "Play audiometry",
+    "level": 3,
+    "aliases": [
+     "conditioned play audiometry",
+     "performance test"
+    ]
+   },
+   {
+    "answer": "Auditory brainstem response",
+    "level": 3,
+    "aliases": [
+     "ABR",
+     "AABR",
+     "BSER",
+     "brainstem response",
+     "automated auditory brainstem response"
+    ]
+   },
+   {
+    "answer": "Speech audiometry",
+    "level": 4,
+    "aliases": [
+     "speech",
+     "speech perception",
+     "speech discrimination"
+    ]
+   },
+   {
+    "answer": "Distraction",
+    "level": 5
+   },
+   {
+    "answer": "McCormick toy test",
+    "level": 6,
+    "aliases": [
+     "mccormick",
+     "toy",
+     "mccormick toy discrimination"
+    ]
+   },
+   {
+    "answer": "Bone conduction",
+    "level": 5,
+    "aliases": [
+     "bone"
+    ]
+   },
+   {
+    "answer": "Tuning fork",
+    "level": 6,
+    "aliases": [
+     "rinne",
+     "weber",
+     "rinne and weber"
+    ]
+   },
+   {
+    "answer": "Whispered voice",
+    "level": 7,
+    "aliases": [
+     "whisper",
+     "whisper voice"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nhs.uk/conditions/hearing-tests/"
+ },
+ {
+  "id": "q71",
+  "input": "text",
+  "prompt": "Name a condition associated with language disorder (a CATALISE \"differentiating condition\")",
+  "ignore": [
+   "disorder",
+   "syndrome"
+  ],
+  "answers": [
+   {
+    "answer": "Autism",
+    "level": 0,
+    "aliases": [
+     "ASD",
+     "autistic spectrum",
+     "autism spectrum"
+    ]
+   },
+   {
+    "answer": "Down's syndrome",
+    "level": 0,
+    "aliases": [
+     "down"
+    ]
+   },
+   {
+    "answer": "Intellectual disability",
+    "level": 1,
+    "aliases": [
+     "learning disability",
+     "LD",
+     "ID"
+    ]
+   },
+   {
+    "answer": "Hearing loss",
+    "level": 1,
+    "aliases": [
+     "sensorineural hearing loss",
+     "deafness",
+     "hearing impairment"
+    ]
+   },
+   {
+    "answer": "Brain injury",
+    "level": 1,
+    "aliases": [
+     "ABI",
+     "TBI",
+     "acquired brain injury",
+     "head injury"
+    ]
+   },
+   {
+    "answer": "Cerebral palsy",
+    "level": 2,
+    "aliases": [
+     "CP"
+    ]
+   },
+   {
+    "answer": "Other genetic condition",
+    "level": 4,
+    "aliases": [
+     "genetic",
+     "genetic condition",
+     "fragile x",
+     "williams"
+    ]
+   },
+   {
+    "answer": "Epileptic aphasia",
+    "level": 7,
+    "aliases": [
+     "acquired epileptic aphasia",
+     "landau kleffner",
+     "epilepsy"
+    ]
+   },
+   {
+    "answer": "Neurodegenerative condition",
+    "level": 6,
+    "aliases": [
+     "neurodegenerative",
+     "degenerative condition"
+    ]
+   }
+  ],
+  "rejects": [
+   "ADHD",
+   "dyslexia",
+   "dyspraxia",
+   "attention deficit"
+  ],
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5638113/"
+ },
+ {
+  "id": "q72",
+  "input": "text",
+  "prompt": "Name a principle of the Mental Capacity Act 2005 (England and Wales), or something a person must be able to do to make a decision",
+  "ignore": [
+   "the",
+   "information",
+   "to",
+   "a"
+  ],
+  "answers": [
+   {
+    "answer": "Understand",
+    "level": 0,
+    "aliases": [
+     "understand it",
+     "understanding",
+     "understand decision"
+    ]
+   },
+   {
+    "answer": "Retain",
+    "level": 0,
+    "aliases": [
+     "retain it",
+     "remember",
+     "retaining"
+    ]
+   },
+   {
+    "answer": "Weigh up",
+    "level": 0,
+    "aliases": [
+     "weigh",
+     "use or weigh",
+     "use and weigh",
+     "weigh it up",
+     "weighing up",
+     "use"
+    ]
+   },
+   {
+    "answer": "Communicate a decision",
+    "level": 0,
+    "aliases": [
+     "communicate",
+     "communicating",
+     "communicate their decision"
+    ]
+   },
+   {
+    "answer": "Assume capacity",
+    "level": 1,
+    "aliases": [
+     "presumption of capacity",
+     "presume capacity",
+     "capacity is assumed",
+     "assumption of capacity"
+    ]
+   },
+   {
+    "answer": "Best interests",
+    "level": 1,
+    "aliases": [
+     "best interest",
+     "act in best interests"
+    ]
+   },
+   {
+    "answer": "Unwise decisions",
+    "level": 4,
+    "aliases": [
+     "unwise decision",
+     "right make unwise decisions",
+     "unwise"
+    ]
+   },
+   {
+    "answer": "Support to decide",
+    "level": 5,
+    "aliases": [
+     "all practicable steps",
+     "support",
+     "supported decision making",
+     "help decide",
+     "support make decision"
+    ]
+   },
+   {
+    "answer": "Least restrictive option",
+    "level": 7,
+    "aliases": [
+     "least restrictive",
+     "less restrictive"
+    ]
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.legislation.gov.uk/ukpga/2005/9/section/3"
+ },
+ {
+  "id": "q73",
+  "input": "choice",
+  "prompt": "Pick a voiced consonant heard in English",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "b",
+    "level": 0
+   },
+   {
+    "answer": "d",
+    "level": 0
+   },
+   {
+    "answer": "ɡ",
+    "level": 0
+   },
+   {
+    "answer": "z",
+    "level": 0
+   },
+   {
+    "answer": "v",
+    "level": 1
+   },
+   {
+    "answer": "m",
+    "level": 1
+   },
+   {
+    "answer": "n",
+    "level": 1
+   },
+   {
+    "answer": "l",
+    "level": 2
+   },
+   {
+    "answer": "dʒ",
+    "level": 2
+   },
+   {
+    "answer": "ð",
+    "level": 3
+   },
+   {
+    "answer": "ŋ",
+    "level": 3
+   },
+   {
+    "answer": "w",
+    "level": 3
+   },
+   {
+    "answer": "j",
+    "level": 4
+   },
+   {
+    "answer": "ɹ",
+    "level": 4
+   },
+   {
+    "answer": "ʒ",
+    "level": 5
+   },
+   {
+    "answer": "ɾ",
+    "level": 7
+   }
+  ],
+  "rejects": [
+   "p",
+   "t",
+   "k",
+   "s",
+   "f",
+   "θ",
+   "ʃ",
+   "h",
+   "tʃ"
+  ],
+  "source": "https://www.internationalphoneticassociation.org/content/full-ipa-chart"
+ },
+ {
+  "id": "q74",
+  "input": "choice",
+  "prompt": "Pick a central vowel from the full IPA chart",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ə",
+    "level": 0
+   },
+   {
+    "answer": "ɜ",
+    "level": 2
+   },
+   {
+    "answer": "ɐ",
+    "level": 4
+   },
+   {
+    "answer": "ɨ",
+    "level": 5
+   },
+   {
+    "answer": "ʉ",
+    "level": 5
+   },
+   {
+    "answer": "ɘ",
+    "level": 6
+   },
+   {
+    "answer": "ɵ",
+    "level": 6
+   },
+   {
+    "answer": "ɞ",
+    "level": 7
+   }
+  ],
+  "rejects": [
+   "i",
+   "u",
+   "e",
+   "ɑ",
+   "ɔ",
+   "y",
+   "æ",
+   "ɯ"
+  ],
+  "source": "https://www.internationalphoneticassociation.org/content/full-ipa-chart"
+ },
+ {
+  "id": "q75",
+  "input": "choice",
+  "prompt": "Pick a retroflex consonant from the full IPA chart",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ʈ",
+    "level": 0
+   },
+   {
+    "answer": "ɖ",
+    "level": 0
+   },
+   {
+    "answer": "ɳ",
+    "level": 2
+   },
+   {
+    "answer": "ʂ",
+    "level": 3
+   },
+   {
+    "answer": "ʐ",
+    "level": 4
+   },
+   {
+    "answer": "ɻ",
+    "level": 4
+   },
+   {
+    "answer": "ɭ",
+    "level": 5
+   },
+   {
+    "answer": "ɽ",
+    "level": 7
+   }
+  ],
+  "rejects": [
+   "t",
+   "d",
+   "n",
+   "ɲ",
+   "s",
+   "z",
+   "ɹ",
+   "ɫ"
+  ],
+  "source": "https://www.internationalphoneticassociation.org/content/full-ipa-chart"
+ },
+ {
+  "id": "w43",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: nerve",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "nɜːv",
+    "aliases": []
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w44",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: palate",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ˈpælət",
+    "aliases": [
+     "ˈpælɪt"
+    ]
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w45",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: saliva",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "səˈlaɪvə",
+    "aliases": []
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w46",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: stroke",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "stɹəʊk",
+    "aliases": []
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w47",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: autism",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ˈɔːtɪzəm",
+    "aliases": [
+     "ˈɔːtɪzm"
+    ]
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w48",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: trachea",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "tɹəˈkiːə",
+    "aliases": [
+     "ˈtɹeɪkiə",
+     "ˈtɹeɪkɪə"
+    ]
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w49",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: chart",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "tʃɑːt",
+    "aliases": []
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w50",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: syllable",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ˈsɪləbəl",
+    "aliases": [
+     "ˈsɪləbl"
+    ]
+   }
+  ],
+  "rejects": []
+ },
+ {
+  "id": "w51",
+  "input": "transcribe",
+  "prompt": "Type this word in British English IPA: uvula",
+  "ignore": [],
+  "answers": [
+   {
+    "answer": "ˈjuːvjʊlə",
+    "aliases": [
+     "ˈjuːvjələ",
+     "ˈjuːvjulə"
+    ]
+   }
+  ],
+  "rejects": []
  }
 ];

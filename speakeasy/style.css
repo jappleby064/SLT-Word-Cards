@@ -43,6 +43,7 @@ button { padding: .5rem 1rem; cursor: pointer; touch-action: manipulation; }
 .quiet { background: none; border-color: transparent; color: var(--soft); text-decoration: underline; padding-inline: 0; justify-self: start; }
 .row { display: flex; gap: .5rem; }
 #play, #next { width: 100%; min-height: 56px; font-size: 1.15rem; margin-top: 1rem; }
+.next-quiz { margin: .75rem 0; }
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
 .actions button { min-height: 52px; padding-inline: .5rem; }
 #shared:not(:empty), #tomorrow { margin-top: .6rem; }

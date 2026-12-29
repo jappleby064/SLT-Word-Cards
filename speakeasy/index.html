@@ -36,6 +36,7 @@
     <h2 class="band">Instructions</h2>
     <p>Give one answer to each item. Any correct answer scores, but the ones other SLTs wouldn't think of score more. The items change every day.</p>
     <button id="play" class="primary" type="button">Start</button>
+    <p class="next-quiz"></p>
     <h2 class="band">Scoring key</h2>
     <ol id="scale" class="key"></ol>
   </section>
@@ -83,6 +84,7 @@
       <div><dt>Total score<span id="was-untimed" hidden> (untimed)</span></dt><dd id="total"></dd></div>
       <div class="wide"><dt>Overall level</dt><dd id="overall" tabindex="-1"></dd></div>
     </dl>
+    <p class="next-quiz"></p>
     <h2 class="band">Profile</h2>
     <div id="profile" aria-hidden="true"></div>
     <h2 class="band">Responses</h2>
@@ -95,7 +97,7 @@
     </div>
     <p id="shared" role="status"></p>
     <img id="sheet-image" alt="" hidden>
-    <p id="tomorrow">New items tomorrow. Until then your latest result is saved in this browser, and playing again replaces it.</p>
+    <p id="tomorrow">Your latest result is saved in this browser until the next quiz. Playing again replaces it.</p>
     <div id="playtest" hidden>
       <h2 class="band">Playtest: refused answers</h2>
       <pre id="refused"></pre>
