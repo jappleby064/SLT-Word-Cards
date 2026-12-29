@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Speakeasy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="sheet">
+  <header class="form-head">
+    <h1>Speakeasy</h1>
+    <p>Record form</p>
+  </header>
+
+  <section id="start">
+    <dl class="fields">
+      <div><dt>Date</dt><dd class="today"></dd></div>
+      <div><dt>Items</dt><dd>7</dd></div>
+      <div><dt>Time per item</dt><dd>25 seconds</dd></div>
+    </dl>
+    <h2 class="band">Instructions</h2>
+    <p>Give one answer to each item. Any correct answer scores, but the ones other SLTs wouldn't think of score more. The items change every day.</p>
+    <button id="play" class="primary" type="button">Start</button>
+    <h2 class="band">Scoring key</h2>
+    <ol id="scale" class="key"></ol>
+  </section>
+
+  <div id="strip" class="strip" hidden></div>
+
+  <section id="ask" hidden>
+    <div id="timer" class="timer"><span>Time left</span><div class="track"><div id="bar"></div></div><span id="seconds"></span></div>
+    <form id="form" class="item" autocomplete="off">
+      <span class="number" aria-hidden="true"></span>
+      <div class="item-body">
+        <label id="prompt" for="answer"></label>
+        <p id="hint"></p>
+        <div id="choices" class="choices" role="group" aria-labelledby="prompt" tabindex="-1" hidden></div>
+        <div id="entry" class="row">
+          <input id="answer" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+          <button class="primary" type="submit">Record</button>
+        </div>
+        <p id="feedback" role="status"></p>
+      </div>
+      <div id="ipa" hidden></div>
+      <button id="skip" class="quiet" type="button">Skip this item</button>
+    </form>
+  </section>
+
+  <section id="reveal" hidden>
+    <div class="item">
+      <span class="number" aria-hidden="true"></span>
+      <div class="item-body" id="served">
+        <p id="served-prompt"></p>
+        <p class="caption">Response</p>
+        <p id="served-answer" class="written"></p>
+        <p class="caption">Score</p>
+        <div id="rating" class="rating" aria-hidden="true"></div>
+        <p id="verdict"><strong id="served-level"></strong> <span id="served-points"></span></p>
+        <p id="served-note"></p>
+      </div>
+    </div>
+    <button id="next" class="primary" type="button" aria-describedby="served"></button>
+  </section>
+
+  <section id="results" hidden>
+    <dl class="fields">
+      <div><dt>Date</dt><dd class="today"></dd></div>
+      <div><dt>Total score</dt><dd id="total"></dd></div>
+      <div class="wide"><dt>Overall level</dt><dd id="overall" tabindex="-1"></dd></div>
+    </dl>
+    <h2 class="band">Profile</h2>
+    <div id="profile" aria-hidden="true"></div>
+    <h2 class="band">Responses</h2>
+    <ol id="rounds"></ol>
+    <div class="row">
+      <button id="again" class="primary" type="button">Play again</button>
+      <button id="share" type="button">Copy result</button>
+    </div>
+    <p id="shared" role="status"></p>
+    <p id="tomorrow">New items tomorrow. Your result is saved in this browser until then.</p>
+    <div id="playtest" hidden>
+      <h2 class="band">Playtest: refused answers</h2>
+      <pre id="refused"></pre>
+      <button id="copy-refused" type="button">Copy refused answers</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>For fun only. Levels here describe how unusual an answer is, not food or drink safety.</p>
+  <p>Some level names come from the <a href="https://iddsi.org/framework/">IDDSI Framework</a>, licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. This game is not affiliated with or endorsed by IDDSI.</p>
+</footer>
+<script src="levels.js"></script>
+<script src="match.js"></script>
+<script src="ipa-keyboard.js"></script>
+<script src="questions.js"></script>
+<script src="daily.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

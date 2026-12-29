@@ -1,0 +1,136 @@
+/* Phone first: the base rules are for a narrow screen, and the last block widens them.
+
+   An SLT assessment record form: white form stock, one spot ink, ruled boxes, and
+   responses that look filled in by hand. Colours and fonts follow speakeasy-slt.uk. */
+:root {
+  --desk: #f6f3ec; --paper: #fffefb; --ink: #1d2a2c; --soft: #52616a;
+  --form: #135e5c; --tint: #e6efee; --line: #9dbab8; --pen: #1f3d7a; --alert: #9c4322;
+  --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --hand: 'Bradley Hand', 'Segoe Print', 'Comic Sans MS', cursive;
+  --ipa: 'Gentium Plus', 'Charis SIL', 'Doulos SIL', 'Lucida Sans Unicode', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; padding: 0; background: var(--desk); color: var(--ink); font: 1rem/1.5 var(--font); }
+p, dl, dd { margin: 0; }
+:focus-visible { outline: 3px solid var(--form); outline-offset: 2px; }
+#overall:focus, .choices:focus { outline: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.ipa, .ipa-key { font-family: var(--ipa) !important; }
+
+/* The sheet */
+/* On a phone the sheet is the whole screen. */
+.sheet { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; padding: .75rem .75rem 1rem; background: var(--paper); }
+.level-fill { background: var(--fill) !important; color: var(--on-fill) !important; }
+.form-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 3px solid var(--form); margin-bottom: .75rem; color: var(--form); }
+h1 { font: 700 1.5rem/1.3 var(--display); margin: 0; }
+.band { font-size: 1rem; line-height: 1.4; margin: 1.5rem 0 .75rem; padding: .3rem .6rem; background: var(--form); color: #fff; }
+.fields { display: flex; flex-wrap: wrap; border: 1px solid var(--line); border-width: 1px 0 0 1px; }
+.fields > div { flex: 1 1 7rem; padding: .3rem .6rem .4rem; border: 1px solid var(--line); border-width: 0 1px 1px 0; }
+.fields > .wide { flex-basis: 11rem; }
+.fields .level-fill dt { color: inherit; }
+dt, .caption { font-size: .8rem; color: var(--form); }
+dd { font-weight: 600; }
+#overall, #total { font-size: 1.35rem; line-height: 1.3; }
+.key { list-style: none; margin: 0; padding: 0; }
+.key li { display: flex; justify-content: space-between; padding: .4rem .75rem; font-weight: 600; }
+
+/* Controls */
+button, input[type=text] { font: inherit; color: inherit; min-height: 44px; border: 1px solid var(--form); border-radius: 0; background: var(--paper); }
+button { padding: .5rem 1rem; cursor: pointer; touch-action: manipulation; }
+.primary { background: var(--form); color: #fff; font-weight: 600; }
+.quiet { background: none; border-color: transparent; color: var(--soft); text-decoration: underline; padding-inline: 0; justify-self: start; }
+.row { display: flex; gap: .5rem; }
+#play, #next { width: 100%; min-height: 56px; font-size: 1.15rem; margin-top: 1rem; }
+#results .row button { flex: 1; min-height: 52px; }
+/* Next sits at the bottom of the phone screen, under the thumb. */
+#reveal { flex: 1; display: flex; flex-direction: column; }
+#next { margin-top: auto; }
+
+/* Score boxes across the top */
+.strip { display: grid; grid-template-columns: repeat(7, 1fr) 1.5fr; margin-bottom: .75rem; border: 1px solid var(--line); border-right: 0; position: relative; }
+.strip > span:not(.sr-only) { min-height: 3rem; text-align: center; border-right: 1px solid var(--line); font-weight: 600; font-variant-numeric: tabular-nums; }
+.strip small { display: block; font-size: .75rem; line-height: 1.4; font-weight: 400; background: var(--tint); color: var(--form); }
+.strip .level-fill small { background: none; color: inherit; }
+.strip .now small { background: var(--form); color: #fff; }
+
+.timer { display: flex; align-items: center; gap: .6rem; margin-bottom: .75rem; font-size: .875rem; color: var(--form); }
+.track { flex: 1; height: 10px; border: 1px solid var(--form); }
+#bar { height: 100%; background: var(--form); transform-origin: left; }
+#seconds { min-width: 2ch; text-align: right; font-size: 1.4rem; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.timer.low { color: var(--alert); }
+.timer.low #bar { background: var(--alert); }
+
+/* A numbered item. The number sits in the corner of the prompt, so answers get the full width. */
+.item { position: relative; }
+.item > .number { position: absolute; top: 0; left: 0; }
+#prompt, #served-prompt, #rounds .prompt { min-height: 2.25rem; padding-left: 3rem; }
+.number { width: 2.25rem; height: 2.25rem; display: grid; place-items: center; border: 1px solid var(--form); color: var(--form); font-weight: 600; }
+#prompt, #served-prompt { display: block; font-size: 1.35rem; font-weight: 600; line-height: 1.3; padding-top: .2rem; margin-bottom: .6rem; }
+#hint { color: var(--soft); font-size: .9rem; margin-bottom: .6rem; }
+#hint:empty { display: none; }
+#answer { flex: 1; min-width: 0; min-height: 54px; padding: .5rem .75rem; font-size: 1.25rem; }
+#feedback { min-height: 1.5rem; margin: .4rem 0; color: var(--alert); }
+.choices { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; }
+.choices button { min-height: 84px; padding: 0; font-family: var(--ipa); font-size: 2.1rem; }
+.ipa-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .4rem; }
+.ipa-bar .spacer { flex: 1; }
+.tab { padding: .5rem .6rem; font-size: .875rem; }
+.tab[aria-pressed=true] { background: var(--form); color: #fff; }
+.ipa-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; }
+.ipa-key { padding: 0; min-height: 48px; font-size: 1.4rem; border-color: var(--line); }
+
+/* Filled in by hand */
+.written { font-family: var(--hand); color: var(--pen); font-size: 1.6rem; line-height: 1.4; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+#served .written { font-size: 2.1rem; margin-bottom: 1rem; }
+.rating { display: grid; grid-template-columns: repeat(8, 1fr); margin: .4rem 0 1.25rem; }
+.rating span { position: relative; padding: .6rem 0; text-align: center; font-variant-numeric: tabular-nums; }
+.rating .ringed { font-weight: 700; }
+.rating .ringed::after { content: ''; position: absolute; inset: -5px -4px; border: 3px solid var(--ink); z-index: 1; border-radius: 50%; transform: rotate(-8deg); }
+/* The level reached, as a big block of its colour. */
+#verdict { padding: 1.5rem 1rem; text-align: center; border: 1px solid var(--line); font-size: 1.15rem; }
+#served-level { display: block; font: 700 2.1rem/1.2 var(--display); }
+#served-level:empty { display: none; }
+#served-note { color: var(--soft); margin: .75rem 0 1rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .rating .ringed::after { animation: ring .3s .1s ease-out both; }
+  @keyframes ring { from { opacity: 0; transform: rotate(-8deg) scale(1.6); } }
+}
+
+/* Completed form */
+#profile svg { display: block; width: 100%; max-width: 30rem; }
+#profile text { font: 600 11px var(--font); }
+#profile .grid { stroke: var(--line); stroke-width: 1; }
+#profile polyline { fill: none; stroke: var(--pen); stroke-width: 1.5; }
+#profile .marks { stroke: var(--pen); stroke-width: 2.5; stroke-linecap: round; }
+#rounds { list-style: none; margin: 0 0 1.25rem; padding: 0; }
+#rounds > li { padding: .9rem 0; border-bottom: 1px solid var(--line); }
+#rounds > li > .number { top: .9rem; }
+#rounds > li > .mark { position: absolute; top: .9rem; right: 0; width: 3rem; }
+#rounds .prompt { padding-right: 3.6rem; margin-bottom: .3rem; }
+#rounds .written { font-size: 1.35rem; }
+#rounds .level { font-weight: 600; margin-top: .25rem; }
+.mark { height: 2.25rem; display: grid; place-items: center; border: 1px solid var(--form); background: var(--tint); font-weight: 700; }
+summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: var(--form); text-decoration: underline; }
+#rounds ul { list-style: none; margin: 0; padding: 0; }
+#rounds ul li { padding: .3rem 0; border-top: 1px solid var(--line); }
+#rounds ul small { display: block; color: var(--soft); }
+.tag { display: inline-block; min-width: 9.5rem; margin-right: .6rem; padding: .1rem .5rem; font-size: .85rem; font-weight: 600; }
+pre { white-space: pre-wrap; border: 1px solid var(--line); padding: .75rem; }
+
+/* The small print is on the first and last screens; items get the whole phone. */
+[data-screen=ask] footer, [data-screen=reveal] footer { display: none; }
+footer { padding: 1rem .75rem; color: var(--soft); font-size: .85rem; }
+footer a { color: inherit; }
+
+@media (min-width: 600px) {
+  body { padding: 1.5rem 1rem; }
+  .sheet, footer { max-width: 42rem; margin: 0 auto; }
+  .sheet { min-height: 0; padding: 1.5rem; border: 1px solid var(--line); box-shadow: 0 1px 3px rgb(29 42 44 / .12); }
+  footer { padding: 1rem 0; }
+  h1 { font-size: 1.75rem; }
+  .choices { grid-template-columns: repeat(7, 1fr); }
+  .ipa-grid { grid-template-columns: repeat(10, 1fr); }
+  #next { margin-top: 1rem; }
+}
