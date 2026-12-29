@@ -7425,5 +7425,631 @@ window.QUESTIONS = [
    }
   ],
   "rejects": []
+ },
+ {
+  "id": "q76",
+  "input": "text",
+  "prompt": "Name an NHS role directly involved in stroke care",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Occupational therapist",
+    "level": 0,
+    "aliases": [
+     "OT"
+    ]
+   },
+   {
+    "answer": "Physiotherapist",
+    "level": 0,
+    "aliases": [
+     "physio",
+     "physiotherapists",
+     "physiotherapy"
+    ]
+   },
+   {
+    "answer": "Nurse",
+    "level": 1,
+    "aliases": [
+     "stroke nurse",
+     "nurses",
+     "CNS"
+    ]
+   },
+   {
+    "answer": "Dietitian",
+    "level": 2,
+    "aliases": [
+     "dietician",
+     "dietitians",
+     "dieticians"
+    ]
+   },
+   {
+    "answer": "Stroke consultant",
+    "level": 1,
+    "aliases": [
+     "stroke physician",
+     "physician",
+     "doctor",
+     "neurologist",
+     "stroke doctor",
+     "rehabilitation physician"
+    ]
+   },
+   {
+    "answer": "Psychologist",
+    "level": 3,
+    "aliases": [
+     "neuropsychologist",
+     "psychologists",
+     "psychology"
+    ]
+   },
+   {
+    "answer": "Rehabilitation assistant",
+    "level": 5,
+    "aliases": [
+     "rehab assistant",
+     "therapy assistant",
+     "assistant"
+    ]
+   },
+   {
+    "answer": "Paramedic",
+    "level": 4,
+    "aliases": [
+     "paramedics",
+     "ambulance"
+    ]
+   },
+   {
+    "answer": "Radiographer",
+    "level": 5,
+    "aliases": [
+     "radiographers"
+    ]
+   },
+   {
+    "answer": "Radiologist",
+    "level": 5,
+    "aliases": [
+     "radiologists"
+    ]
+   },
+   {
+    "answer": "Pharmacist",
+    "level": 5,
+    "aliases": [
+     "pharmacists",
+     "pharmacy"
+    ]
+   },
+   {
+    "answer": "Podiatrist",
+    "level": 6,
+    "aliases": [
+     "podiatry"
+    ]
+   },
+   {
+    "answer": "Audiologist",
+    "level": 6,
+    "aliases": [
+     "audiology"
+    ]
+   },
+   {
+    "answer": "Orthotist",
+    "level": 6,
+    "aliases": [
+     "orthotics"
+    ]
+   },
+   {
+    "answer": "Orthoptist",
+    "level": 7,
+    "aliases": [
+     "orthoptists"
+    ],
+    "note": "Orthoptists assess eye movement and vision problems after a stroke."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nice.org.uk/guidance/ng236/chapter/Recommendations"
+ },
+ {
+  "id": "q77",
+  "input": "text",
+  "prompt": "Name an NHS role directly involved in motor neurone disease",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Neurologist",
+    "level": 0,
+    "aliases": [
+     "neurologists",
+     "neurology"
+    ]
+   },
+   {
+    "answer": "Occupational therapist",
+    "level": 1,
+    "aliases": [
+     "OT"
+    ]
+   },
+   {
+    "answer": "Physiotherapist",
+    "level": 1,
+    "aliases": [
+     "physio",
+     "physiotherapists",
+     "physiotherapy"
+    ]
+   },
+   {
+    "answer": "Specialist nurse",
+    "level": 1,
+    "aliases": [
+     "nurse",
+     "CNS",
+     "nurses",
+     "nurse specialist"
+    ]
+   },
+   {
+    "answer": "Dietitian",
+    "level": 2,
+    "aliases": [
+     "dietician",
+     "dietitians",
+     "dieticians"
+    ]
+   },
+   {
+    "answer": "GP",
+    "level": 3,
+    "aliases": [
+     "general practitioner",
+     "doctor"
+    ]
+   },
+   {
+    "answer": "Palliative care specialist",
+    "level": 3,
+    "aliases": [
+     "palliative care",
+     "palliative care nurse",
+     "palliative care consultant",
+     "palliative"
+    ]
+   },
+   {
+    "answer": "Psychologist",
+    "level": 4,
+    "aliases": [
+     "neuropsychologist",
+     "psychologists",
+     "psychology"
+    ]
+   },
+   {
+    "answer": "Counsellor",
+    "level": 5,
+    "aliases": [
+     "counselling",
+     "counselor"
+    ]
+   },
+   {
+    "answer": "Gastroenterologist",
+    "level": 6,
+    "aliases": [
+     "gastroenterology"
+    ]
+   },
+   {
+    "answer": "Orthotist",
+    "level": 6,
+    "aliases": [
+     "orthotics"
+    ]
+   },
+   {
+    "answer": "Respiratory physiologist",
+    "level": 7,
+    "aliases": [
+     "respiratory",
+     "respiratory physician",
+     "respiratory nurse"
+    ],
+    "note": "They assess breathing function, which MND can weaken."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nice.org.uk/guidance/ng42/chapter/Recommendations"
+ },
+ {
+  "id": "q78",
+  "input": "text",
+  "prompt": "Name an NHS role directly involved in autism assessment for children",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Paediatrician",
+    "level": 0,
+    "aliases": [
+     "community paediatrician",
+     "paediatricians",
+     "pediatrician",
+     "doctor"
+    ]
+   },
+   {
+    "answer": "Psychologist",
+    "level": 1,
+    "aliases": [
+     "neuropsychologist",
+     "psychologists",
+     "psychology"
+    ]
+   },
+   {
+    "answer": "Occupational therapist",
+    "level": 1,
+    "aliases": [
+     "OT"
+    ]
+   },
+   {
+    "answer": "Psychiatrist",
+    "level": 3,
+    "aliases": [
+     "child and adolescent psychiatrist",
+     "child psychiatrist",
+     "psychiatrists",
+     "CAMHS psychiatrist"
+    ]
+   },
+   {
+    "answer": "Health visitor",
+    "level": 4,
+    "aliases": [
+     "health visitors",
+     "specialist health visitor"
+    ]
+   },
+   {
+    "answer": "Specialist nurse",
+    "level": 4,
+    "aliases": [
+     "nurse",
+     "CNS",
+     "nurses",
+     "nurse specialist"
+    ]
+   },
+   {
+    "answer": "Paediatric neurologist",
+    "level": 7,
+    "aliases": [
+     "neurologist"
+    ],
+    "note": "NICE lists them as an alternative to a paediatrician on the team."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.nice.org.uk/guidance/cg128/chapter/Recommendations"
+ },
+ {
+  "id": "q79",
+  "input": "text",
+  "prompt": "Name an NHS role directly involved in cleft lip and palate",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Cleft surgeon",
+    "level": 0,
+    "aliases": [
+     "surgeon",
+     "plastic surgeon",
+     "maxillofacial surgeon"
+    ]
+   },
+   {
+    "answer": "Specialist nurse",
+    "level": 1,
+    "aliases": [
+     "nurse",
+     "CNS",
+     "nurses",
+     "nurse specialist"
+    ]
+   },
+   {
+    "answer": "Orthodontist",
+    "level": 1,
+    "aliases": [
+     "orthodontists",
+     "orthodontics"
+    ]
+   },
+   {
+    "answer": "Audiologist",
+    "level": 2,
+    "aliases": [
+     "audiologists",
+     "audiology"
+    ]
+   },
+   {
+    "answer": "Psychologist",
+    "level": 3,
+    "aliases": [
+     "neuropsychologist",
+     "psychologists",
+     "psychology"
+    ]
+   },
+   {
+    "answer": "Paediatric dentist",
+    "level": 3,
+    "aliases": [
+     "dentist",
+     "dentists"
+    ]
+   },
+   {
+    "answer": "Paediatrician",
+    "level": 3,
+    "aliases": [
+     "paediatricians",
+     "pediatrician"
+    ]
+   },
+   {
+    "answer": "Dietitian",
+    "level": 4,
+    "aliases": [
+     "dietician",
+     "dietitians",
+     "dieticians"
+    ]
+   },
+   {
+    "answer": "ENT surgeon",
+    "level": 4,
+    "aliases": [
+     "ENT",
+     "ENT consultant",
+     "otolaryngologist",
+     "ENT doctor"
+    ]
+   },
+   {
+    "answer": "Geneticist",
+    "level": 6,
+    "aliases": [
+     "geneticists",
+     "genetics",
+     "genetic counsellor"
+    ]
+   },
+   {
+    "answer": "Restorative dentist",
+    "level": 6
+   },
+   {
+    "answer": "Medical photographer",
+    "level": 7,
+    "aliases": [
+     "photographer",
+     "photography"
+    ],
+    "note": "They keep a picture record of treatment and growth."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.cuh.nhs.uk/patient-information/introduction-to-the-cleft-team/"
+ },
+ {
+  "id": "q80",
+  "input": "text",
+  "prompt": "Name an NHS role directly involved in head and neck cancer",
+  "ignore": [
+   "therapist",
+   "therapists"
+  ],
+  "answers": [
+   {
+    "answer": "Speech and language therapist",
+    "level": 0,
+    "aliases": [
+     "SLT",
+     "speech"
+    ]
+   },
+   {
+    "answer": "Oncologist",
+    "level": 0,
+    "aliases": [
+     "oncologists",
+     "oncology"
+    ]
+   },
+   {
+    "answer": "Specialist nurse",
+    "level": 1,
+    "aliases": [
+     "nurse",
+     "CNS",
+     "nurses",
+     "nurse specialist"
+    ]
+   },
+   {
+    "answer": "ENT surgeon",
+    "level": 1,
+    "aliases": [
+     "ENT",
+     "otolaryngologist",
+     "ENT consultant",
+     "surgeon",
+     "ENT doctor"
+    ]
+   },
+   {
+    "answer": "Dietitian",
+    "level": 1,
+    "aliases": [
+     "dietician",
+     "dietitians",
+     "dieticians"
+    ]
+   },
+   {
+    "answer": "Maxillofacial surgeon",
+    "level": 3,
+    "aliases": [
+     "oral and maxillofacial surgeon",
+     "max fax",
+     "maxfax",
+     "OMFS",
+     "maxillofacial"
+    ]
+   },
+   {
+    "answer": "Radiologist",
+    "level": 3,
+    "aliases": [
+     "radiologists"
+    ]
+   },
+   {
+    "answer": "Radiographer",
+    "level": 3,
+    "aliases": [
+     "radiographers",
+     "therapeutic radiographer"
+    ]
+   },
+   {
+    "answer": "Plastic surgeon",
+    "level": 4,
+    "aliases": [
+     "reconstructive surgeon",
+     "plastic and reconstructive surgeon",
+     "plastics"
+    ]
+   },
+   {
+    "answer": "Dentist",
+    "level": 4,
+    "aliases": [
+     "dentists"
+    ]
+   },
+   {
+    "answer": "Physiotherapist",
+    "level": 4,
+    "aliases": [
+     "physio",
+     "physiotherapists",
+     "physiotherapy"
+    ]
+   },
+   {
+    "answer": "Occupational therapist",
+    "level": 5,
+    "aliases": [
+     "OT"
+    ]
+   },
+   {
+    "answer": "Psychologist",
+    "level": 5,
+    "aliases": [
+     "neuropsychologist",
+     "psychologists",
+     "psychology"
+    ]
+   },
+   {
+    "answer": "Counsellor",
+    "level": 5,
+    "aliases": [
+     "counselor"
+    ]
+   },
+   {
+    "answer": "Pathologist",
+    "level": 6,
+    "aliases": [
+     "pathologists",
+     "histopathologist"
+    ]
+   },
+   {
+    "answer": "Restorative dentist",
+    "level": 6
+   },
+   {
+    "answer": "Oral hygienist",
+    "level": 7,
+    "aliases": [
+     "dental hygienist",
+     "hygienist"
+    ],
+    "note": "They help protect teeth and gums, which treatment can damage."
+   }
+  ],
+  "rejects": [],
+  "source": "https://www.macmillan.org.uk/cancer-information-and-support/head-and-neck-cancer/multidisciplinary-team-for-head-and-neck-cancer"
  }
 ];
