@@ -302,7 +302,6 @@
     }));
     $('shared').textContent = '';
     $('playtest').hidden = !PLAYTEST;
-    $('again').hidden = !PLAYTEST; // one go a day
     $('tomorrow').hidden = PLAYTEST;
     $('refused').textContent = refusedText() || 'None this time.';
     $('overall').focus();
@@ -342,7 +341,7 @@
   });
   const openedOn = dayNumber(new Date());
   $('play').onclick = start;
-  $('again').onclick = () => show('start');
+  $('again').onclick = start; // the new attempt replaces the saved one
   $('form').onsubmit = submit;
   $('skip').onclick = () => finish(null);
   $('next').onclick = next;
