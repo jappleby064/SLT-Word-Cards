@@ -4,7 +4,7 @@
   const { PATTERN, dayNumber, randomFrom, questionsFor } = window.Daily;
   const QUESTIONS = window.QUESTIONS;
   const PROMPTS = PATTERN.length;
-  const SECONDS = 25; // per prompt; the start screen in index.html also mentions this
+  const SECONDS = { text: 25, transcribe: 20, choice: 20 }; // per item; also shown on the start screen in index.html
   const SHARE_URL = 'https://speakeasy-slt.uk/speakeasy/';
   const PLAYTEST = new URLSearchParams(location.search).get('playtest') === '1';
 
@@ -101,6 +101,7 @@
     try {
       localStorage.setItem(SAVE_KEY, JSON.stringify({
         day: game.day,
+        untimed: game.untimed,
         ids: game.questions.map((q) => q.id),
         rounds: game.rounds.map(({ answer, wrong }) => ({ answer: answer && answer.answer, level: answer && answer.level, wrong })),
         item: phase === 'ask' ? { deadline, misses: [...misses] } : null,
@@ -120,8 +121,8 @@
         if (found && !found.answer) throw new Error('answer no longer in the list');
         return { q, answer: found, wrong, points: found ? LEVELS[level].points : 0, options: optionsFor(q, fresh.day) };
       });
-      game = { ...fresh, rounds };
-      if (saved.item && saved.item.deadline > Date.now()) return ask(saved.item);
+      game = { ...fresh, rounds, untimed: !!saved.untimed };
+      if (saved.item && (game.untimed || saved.item.deadline > Date.now())) return ask(saved.item);
       // Time ran out while the page was closed.
       if (saved.item) {
         const q = current();
@@ -141,9 +142,11 @@
     return { date, day, questions: questionsFor(day, QUESTIONS), rounds: [], refused: [] };
   }
 
-  function start() {
+  function start(untimed = false) {
     // Carry on with today's game if one is part-way through.
-    if (!game || game.rounds.length === PROMPTS || game.day !== dayNumber(new Date())) game = newGame();
+    if (!game || game.rounds.length === PROMPTS || game.day !== dayNumber(new Date())) {
+      game = { ...newGame(), untimed };
+    }
     showDate(game.date);
     ask();
   }
@@ -183,16 +186,20 @@
 
     // A deadline on the clock, so switching tabs does not pause the timer.
     clearInterval(ticker);
-    deadline = Math.min(resume ? resume.deadline : Infinity, Date.now() + SECONDS * 1000);
+    $('timer').hidden = game.untimed;
+    if (game.untimed) deadline = Infinity;
+    else deadline = Math.min(resume ? resume.deadline : Infinity, Date.now() + SECONDS[q.input] * 1000);
     save();
-    ticker = setInterval(tick, 100);
-    tick();
+    if (!game.untimed) {
+      ticker = setInterval(tick, 100);
+      tick();
+    }
   }
 
   function tick() {
     const left = Math.max(0, deadline - Date.now()) / 1000;
     $('seconds').textContent = Math.ceil(left);
-    $('bar').style.transform = `scaleX(${left / SECONDS})`;
+    $('bar').style.transform = `scaleX(${left / SECONDS[current().input]})`;
     $('timer').classList.toggle('low', left <= 5);
     if (!left) finish(null);
   }
@@ -301,6 +308,8 @@
       return li;
     }));
     $('shared').textContent = '';
+    $('was-untimed').hidden = !game.untimed;
+    prepareScoresheet();
     $('playtest').hidden = !PLAYTEST;
     $('tomorrow').hidden = PLAYTEST;
     $('refused').textContent = refusedText() || 'None this time.';
@@ -323,9 +332,56 @@
     }
   }
 
-  function share() {
+  const summary = () =>
+    `Speakeasy ${shortDate(game.date)}: ${overallName()}, ${total()} points${game.untimed ? ' (untimed)' : ''}`;
+
+  // Drawn as soon as the results show, because phones only open the share menu straight after a tap.
+  let scoresheet = null;
+  function prepareScoresheet() {
+    scoresheet = null;
+    $('sheet-image').hidden = true;
+    const overall = overallLevel(total(), PROMPTS);
+    const mine = game;
+    window.Scoresheet.draw({
+      date: shortDate(game.date),
+      total: total(),
+      max: PROMPTS * LEVELS[LEVELS.length - 1].points,
+      untimed: game.untimed,
+      address: SHARE_URL.replace('https://', '').replace(/\/$/, ''),
+      overall: overall === null ? null : LEVELS[overall],
+      items: game.rounds.map((r) => ({ points: r.points, level: r.answer ? LEVELS[r.answer.level] : null })),
+    }).toBlob((blob) => {
+      if (!blob || mine !== game) return;
+      const name = `speakeasy-${game.date.getFullYear()}-${String(game.date.getMonth() + 1).padStart(2, '0')}-${String(game.date.getDate()).padStart(2, '0')}.png`;
+      scoresheet = new File([blob], name, { type: 'image/png' });
+    }, 'image/png');
+  }
+
+  async function shareScore() {
+    if (!scoresheet) { $('shared').textContent = 'Could not make the picture on this browser. Try Copy as text.'; return; }
+    const data = { files: [scoresheet], text: `${summary()}\n${SHARE_URL}` };
+    if (navigator.canShare && navigator.canShare(data)) {
+      try { return await navigator.share(data); } catch (e) {
+        if (e.name === 'AbortError') return; // the player closed the share menu
+      }
+    }
+    // No share menu here: save the picture, and show it so it can be copied or held to save.
+    const url = URL.createObjectURL(scoresheet);
+    const a = el('a');
+    a.href = url;
+    a.download = scoresheet.name;
+    a.click();
+    const img = $('sheet-image');
+    if (img.src) URL.revokeObjectURL(img.src);
+    img.src = url;
+    img.alt = `Score sheet. ${summary()}.`;
+    img.hidden = false;
+    $('shared').textContent = 'Picture saved to your downloads. You can also copy it from here.';
+  }
+
+  function copyScore() {
     copy([
-      `Speakeasy ${shortDate(game.date)}: ${overallName()}, ${total()} points`,
+      summary(),
       game.rounds.map((r) => r.points).join(' · '),
       SHARE_URL,
     ].join('\n'));
@@ -340,12 +396,14 @@
     if (!document.hidden && waiting && dayNumber(new Date()) !== openedOn) location.reload();
   });
   const openedOn = dayNumber(new Date());
-  $('play').onclick = start;
-  $('again').onclick = start; // the new attempt replaces the saved one
+  $('play').onclick = () => start();
+  $('untimed').onclick = () => start(true);
+  $('again').onclick = () => start(); // the new attempt replaces the saved one
   $('form').onsubmit = submit;
   $('skip').onclick = () => finish(null);
   $('next').onclick = next;
-  $('share').onclick = share;
+  $('share').onclick = shareScore;
+  $('copy').onclick = copyScore;
   $('copy-refused').onclick = () => copy(refusedText());
   restore();
 })();
